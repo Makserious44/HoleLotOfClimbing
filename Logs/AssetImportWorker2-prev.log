@@ -1,0 +1,282 @@
+Using pre-set license
+Built from '2021.3/release' branch; Version is '2021.3.27f1 (ca3ffb99bcc6) revision 13254651'; Using compiler version '192829333'; Build Type 'Release'
+OS: 'Windows 10  (10.0.19045) 64bit CoreSingleLanguage' Language: 'ru' Physical Memory: 12179 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 1
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\2021.3.27f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker2
+-projectPath
+C:/Users/User/VRRRRRRRRRRRRR
+-logFile
+Logs/AssetImportWorker2.log
+-srvPort
+53864
+Successfully changed project path to: C:/Users/User/VRRRRRRRRRRRRR
+C:/Users/User/VRRRRRRRRRRRRR
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [14196] Host "[IP] 10.10.8.26 [Port] 0 [Flags] 2 [Guid] 2851269559 [EditorId] 2851269559 [Version] 1048832 [Id] WindowsEditor(7,HTC-5) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined multi-casting on [225.0.0.222:54997]...
+
+Player connection [14196] Host "[IP] 10.10.8.26 [Port] 0 [Flags] 2 [Guid] 2851269559 [EditorId] 2851269559 [Version] 1048832 [Id] WindowsEditor(7,HTC-5) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined alternative multi-casting on [225.0.0.222:34997]...
+
+Refreshing native plugins compatible for Editor in 99.80 ms, found 12 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 2021.3.27f1 (ca3ffb99bcc6)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/2021.3.27f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/User/VRRRRRRRRRRRRR/Assets
+GfxDevice: creating device client; threaded=0; jobified=0
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 3060 (ID=0x2487)
+    Vendor:   NVIDIA
+    VRAM:     12124 MB
+    Driver:   31.0.15.2758
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/2021.3.27f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/2021.3.27f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/2021.3.27f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56476
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/2021.3.27f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.008485 seconds.
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 85.89 ms, found 12 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  0.672 seconds
+Domain Reload Profiling:
+	ReloadAssembly (672ms)
+		BeginReloadAssembly (97ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (0ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (1ms)
+		EndReloadAssembly (474ms)
+			LoadAssemblies (93ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (110ms)
+			ReleaseScriptCaches (0ms)
+			RebuildScriptCaches (32ms)
+			SetupLoadedEditorAssemblies (280ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (9ms)
+				SetLoadedEditorAssemblies (0ms)
+				RefreshPlugins (86ms)
+				BeforeProcessingInitializeOnLoad (2ms)
+				ProcessInitializeOnLoadAttributes (136ms)
+				ProcessInitializeOnLoadMethodAttributes (47ms)
+				AfterProcessingInitializeOnLoad (0ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (0ms)
+Platform modules already initialized, skipping
+Registering precompiled user dll's ...
+Registered in 0.008275 seconds.
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory doesn't match image C:\Users\User\VRRRRRRRRRRRRR\Library\PackageCache\com.unity.visualscripting@1.8.0\Editor\VisualScripting.Core\Dependencies\DotNetZip\Unity.VisualScripting.IonicZip.dll
+Symbol file LoadedFromMemory doesn't match image C:\Users\User\VRRRRRRRRRRRRR\Library\PackageCache\com.unity.visualscripting@1.8.0\Editor\VisualScripting.Core\Dependencies\YamlDotNet\Unity.VisualScripting.YamlDotNet.dll
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 127.77 ms, found 12 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Package Manager log level set to [2]
+Mono: successfully reloaded assembly
+- Completed reload, in  1.726 seconds
+Domain Reload Profiling:
+	ReloadAssembly (1728ms)
+		BeginReloadAssembly (174ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (6ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (30ms)
+		EndReloadAssembly (1417ms)
+			LoadAssemblies (170ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (421ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (83ms)
+			SetupLoadedEditorAssemblies (692ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (7ms)
+				SetLoadedEditorAssemblies (0ms)
+				RefreshPlugins (128ms)
+				BeforeProcessingInitializeOnLoad (131ms)
+				ProcessInitializeOnLoadAttributes (383ms)
+				ProcessInitializeOnLoadMethodAttributes (32ms)
+				AfterProcessingInitializeOnLoad (11ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (8ms)
+Platform modules already initialized, skipping
+========================================================================
+Worker process is ready to serve import requests
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.06 seconds
+Refreshing native plugins compatible for Editor in 2.76 ms, found 12 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3883 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 51 unused Assets / (47.9 KB). Loaded Objects now: 4343.
+Memory consumption went from 152.9 MB to 152.8 MB.
+Total: 6.688200 ms (FindLiveObjects: 0.632300 ms CreateObjectMapping: 0.186000 ms MarkObjects: 5.534800 ms  DeleteObjects: 0.333000 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 87488.839855 seconds.
+  path: Assets/Objects/PipeEnd.prefab
+  artifactKey: Guid(a3722515d921508419f87af728e65f89) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Objects/PipeEnd.prefab using Guid(a3722515d921508419f87af728e65f89) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '872cc2ea1d493efc5eb7b84b6085d708') in 0.271832 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000106 seconds.
+  path: Assets/Objects/LachmanFenceClimbable.prefab
+  artifactKey: Guid(d93a036af3e08684faf819b46a478447) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Objects/LachmanFenceClimbable.prefab using Guid(d93a036af3e08684faf819b46a478447) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'fe831581917b1bb5385cd679f89d91f5') in 0.165837 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000063 seconds.
+  path: Assets/Objects/Models/TrubaMedium.obj
+  artifactKey: Guid(edfecc86c1f893d46bc07fb28cd45504) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Objects/Models/TrubaMedium.obj using Guid(edfecc86c1f893d46bc07fb28cd45504) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '72dd9f1697cd3e9a3cafbaf168a6702e') in 0.088792 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000056 seconds.
+  path: Assets/Objects/Models/Materials
+  artifactKey: Guid(23c6e3744722d9245a419422547d37e2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Objects/Models/Materials using Guid(23c6e3744722d9245a419422547d37e2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '666350e47a28b6a72a0d2518d99459dc') in 0.013345 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/Objects/NetFence.prefab
+  artifactKey: Guid(91031ffa21dc0df40838de84589f34f1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Objects/NetFence.prefab using Guid(91031ffa21dc0df40838de84589f34f1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '77554af5f1e4ac766730c7ffeab08c91') in 0.065319 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/Objects/LadderPiece.prefab
+  artifactKey: Guid(43d0eac422a086e4a9a27733b7a12e11) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Objects/LadderPiece.prefab using Guid(43d0eac422a086e4a9a27733b7a12e11) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7a1d2d5edb4cd8551e78502aea70641b') in 0.034121 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Objects/LadderPieceBent1.prefab
+  artifactKey: Guid(bbfb7ed405ae3f84e9dcb149ecaea05f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Objects/LadderPieceBent1.prefab using Guid(bbfb7ed405ae3f84e9dcb149ecaea05f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '15aeee2e35508cebe8456e2676be27ab') in 0.034729 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/Objects/Models/ventelPR.blend
+  artifactKey: Guid(e0440c6ef2917eb43b8d5afba0a09f5d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Objects/Models/ventelPR.blend using Guid(e0440c6ef2917eb43b8d5afba0a09f5d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0a99938587abc7e4e2e9cdd4de70889d') in 0.059118 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Objects/Models/TrubaBetonBig.obj
+  artifactKey: Guid(57adc6b117e639d4fabb3fa1d2afbb5e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Objects/Models/TrubaBetonBig.obj using Guid(57adc6b117e639d4fabb3fa1d2afbb5e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7ae24f6c351d09d4bb0dc86c7ea06b47') in 0.038192 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000050 seconds.
+  path: Assets/Objects/Models/scobaNET2.obj
+  artifactKey: Guid(b3c3e80498975ca4a88d2b67d019378e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Objects/Models/scobaNET2.obj using Guid(b3c3e80498975ca4a88d2b67d019378e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '676561b700987d54d1e36dd1d8a89034') in 0.038270 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/Objects/Lamp.prefab
+  artifactKey: Guid(a6298c06f277222459610aae9d78c3e1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Objects/Lamp.prefab using Guid(a6298c06f277222459610aae9d78c3e1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '28a2e6965833bd0a7cefc7a8aa55a3bc') in 0.086618 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Objects/LadderPieceBent2.prefab
+  artifactKey: Guid(01080702e2fdd6548b61733b65490721) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Objects/LadderPieceBent2.prefab using Guid(01080702e2fdd6548b61733b65490721) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1321d358e11bdb47e50707a7c3a2a27e') in 0.033119 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000046 seconds.
+  path: Assets/Objects/LampCaged.prefab
+  artifactKey: Guid(f2df8cf900c45e144958871f5ca190e3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Objects/LampCaged.prefab using Guid(f2df8cf900c45e144958871f5ca190e3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c41212d2ec19a7adb050172e91bda952') in 0.032563 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/Objects/ConcreteThingy.prefab
+  artifactKey: Guid(6262944e55f1b104ca7aed9e5e3c5390) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Objects/ConcreteThingy.prefab using Guid(6262944e55f1b104ca7aed9e5e3c5390) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '14e9d3310eaa3faf404cb28044f558cc') in 0.038387 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000046 seconds.
+  path: Assets/Objects/LadderDestroyed2.prefab
+  artifactKey: Guid(1e328cdfb8c1c194cb9bbf020be191ff) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Objects/LadderDestroyed2.prefab using Guid(1e328cdfb8c1c194cb9bbf020be191ff) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '38a7039f009d0cc2d03371fb23ecebec') in 0.031234 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/Objects
+  artifactKey: Guid(92688cae8deed2f4ca9b7d9d2e9be670) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Objects using Guid(92688cae8deed2f4ca9b7d9d2e9be670) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a7120b47701531d2b348e8121f78b252') in 0.013473 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000046 seconds.
+  path: Assets/Objects/LadderDestroyed1.prefab
+  artifactKey: Guid(910e2ad3a30cecb4784a2109d0b88e43) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Objects/LadderDestroyed1.prefab using Guid(910e2ad3a30cecb4784a2109d0b88e43) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1b285e85ac18bd6a6119a17f737efb7a') in 0.030346 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Objects/Platform.prefab
+  artifactKey: Guid(5b1559ebb8801084aa6b144bff771587) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Objects/Platform.prefab using Guid(5b1559ebb8801084aa6b144bff771587) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'df11972780f1d966da00734a6cc01b95') in 0.030355 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Objects/Models/Materials/Default Material.mat
+  artifactKey: Guid(ea2e92e216ca5dc48ae5cf871daaaf05) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Objects/Models/Materials/Default Material.mat using Guid(ea2e92e216ca5dc48ae5cf871daaaf05) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '83dc08d6cd7f9172ba7001bb018e5688') in 0.024864 seconds 
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0

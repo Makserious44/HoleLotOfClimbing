@@ -1,0 +1,50 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SteamVR", "SteamVR.csproj", "{834FF1F2-A1D7-1063-D822-8418A90054B7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp", "Assembly-CSharp.csproj", "{28CC5275-40CA-A654-3B20-1A17BE45E845}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SteamVR_Actions", "SteamVR_Actions.csproj", "{87AA95F5-C5CC-83E5-292C-ADC457AE53C7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SteamVR_Input_Editor", "SteamVR_Input_Editor.csproj", "{92917512-7ED9-D301-F4FC-82B8A4303401}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SteamVR_Editor", "SteamVR_Editor.csproj", "{668ECCAD-5DA3-8925-4D30-4DF626139E7C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SteamVR_Windows_EditorHelper", "SteamVR_Windows_EditorHelper.csproj", "{79C31845-DF2D-C436-7040-6EB4FAAFEAA8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{834FF1F2-A1D7-1063-D822-8418A90054B7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{834FF1F2-A1D7-1063-D822-8418A90054B7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{834FF1F2-A1D7-1063-D822-8418A90054B7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{834FF1F2-A1D7-1063-D822-8418A90054B7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{28CC5275-40CA-A654-3B20-1A17BE45E845}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{28CC5275-40CA-A654-3B20-1A17BE45E845}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{28CC5275-40CA-A654-3B20-1A17BE45E845}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{28CC5275-40CA-A654-3B20-1A17BE45E845}.Release|Any CPU.Build.0 = Release|Any CPU
+		{87AA95F5-C5CC-83E5-292C-ADC457AE53C7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{87AA95F5-C5CC-83E5-292C-ADC457AE53C7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{87AA95F5-C5CC-83E5-292C-ADC457AE53C7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{87AA95F5-C5CC-83E5-292C-ADC457AE53C7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{92917512-7ED9-D301-F4FC-82B8A4303401}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{92917512-7ED9-D301-F4FC-82B8A4303401}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{92917512-7ED9-D301-F4FC-82B8A4303401}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{92917512-7ED9-D301-F4FC-82B8A4303401}.Release|Any CPU.Build.0 = Release|Any CPU
+		{668ECCAD-5DA3-8925-4D30-4DF626139E7C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{668ECCAD-5DA3-8925-4D30-4DF626139E7C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{668ECCAD-5DA3-8925-4D30-4DF626139E7C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{668ECCAD-5DA3-8925-4D30-4DF626139E7C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{79C31845-DF2D-C436-7040-6EB4FAAFEAA8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{79C31845-DF2D-C436-7040-6EB4FAAFEAA8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{79C31845-DF2D-C436-7040-6EB4FAAFEAA8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{79C31845-DF2D-C436-7040-6EB4FAAFEAA8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
